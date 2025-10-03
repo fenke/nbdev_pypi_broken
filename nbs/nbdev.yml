@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "nbdev_pypi_broken"
+  site-url: "https://fenke.github.io/nbdev_pypi_broken"
+  description: "test for nbdev pypi bug"
+  repo-branch: main
+  repo-url: "https://github.com/fenke/nbdev_pypi_broken"
